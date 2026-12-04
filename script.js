@@ -1,3 +1,12 @@
+// Open a WhatsApp chat with Arnav Telecom, message prefilled.
+// Called directly inside a submit handler so popup blockers allow it;
+// falls back to same-tab navigation if a new tab is blocked.
+function openWhatsAppLead(text) {
+    const url = 'https://wa.me/918584830090?text=' + encodeURIComponent(text);
+    const win = window.open(url, '_blank');
+    if (!win) window.location.href = url;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     // Offers Banner Dismiss
     const offersBanner = document.getElementById('offers-banner');
@@ -190,45 +199,52 @@ document.addEventListener('DOMContentLoaded', () => {
             if (e.key === 'Escape') hidePopup();
         });
 
-        // Handle Form Submission (AJAX to Formspree)
+        // Handle Form Submission — send the lead to WhatsApp, prefilled
         if (popupForm) {
-            popupForm.addEventListener('submit', async (e) => {
+            popupForm.addEventListener('submit', (e) => {
                 e.preventDefault();
-                const submitBtn = popupForm.querySelector('button[type="submit"]');
-                submitBtn.textContent = 'Sending...';
-                submitBtn.disabled = true;
+                const d = new FormData(popupForm);
+                const text = 'Hi Arnav Telecom, please share your best price.\n\n' +
+                    'Name: ' + (d.get('name') || '') + '\n' +
+                    'Phone: ' + (d.get('phone') || '') + '\n' +
+                    'Interested in: ' + (d.get('interest') || '') + '\n' +
+                    'City / Area: ' + (d.get('city') || '-') + '\n' +
+                    'Page: ' + (sourcePage ? sourcePage.value : window.location.pathname);
 
-                try {
-                    const formData = new FormData(popupForm);
-                    const response = await fetch(popupForm.action, {
-                        method: 'POST',
-                        body: formData,
-                        headers: { 'Accept': 'application/json' }
-                    });
-
-                    if (response.ok) {
-                        // Show success state
-                        popupForm.style.display = 'none';
-                        popupSuccess.style.display = 'block';
-                        sessionStorage.setItem(POPUP_KEY, '1');
-                        clearTimeout(popupTimer);
-
-                        // Push to dataLayer for Google Analytics (if available)
-                        if (window.dataLayer) {
-                            window.dataLayer.push({ event: 'lead_submitted', source: sourcePage.value });
-                        }
-                    } else {
-                        submitBtn.textContent = 'Try Again';
-                        submitBtn.disabled = false;
-                        alert('Something went wrong. Please WhatsApp us directly.');
-                    }
-                } catch (err) {
-                    submitBtn.textContent = 'Try Again';
-                    submitBtn.disabled = false;
-                    alert('Network error. Please try WhatsApp.');
+                popupForm.style.display = 'none';
+                popupSuccess.style.display = 'block';
+                try { localStorage.setItem(POPUP_KEY, new Date().toDateString()); }
+                catch (err) { sessionStorage.setItem(POPUP_KEY, '1'); }
+                clearTimeout(popupTimer);
+                if (window.dataLayer) {
+                    window.dataLayer.push({ event: 'lead_submitted', source: sourcePage ? sourcePage.value : '' });
                 }
+                openWhatsAppLead(text);
             });
         }
+    }
+
+    // ================================================================
+    // FRANCHISE FORM — sends the application to WhatsApp, prefilled
+    // ================================================================
+    const franchiseForm = document.getElementById('franchise-inquiry-form');
+    if (franchiseForm) {
+        const franchiseSuccess = document.getElementById('franchise-form-success');
+        franchiseForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const d = new FormData(franchiseForm);
+            const text = 'Hi Arnav Telecom, I want to apply for a Franchise.\n\n' +
+                'Name: ' + (d.get('name') || '') + '\n' +
+                'Phone: ' + (d.get('phone') || '') + '\n' +
+                'Proposed location: ' + (d.get('location') || '') + '\n' +
+                'Investment range: ' + (d.get('investment') || '') + '\n' +
+                'Available space: ' + (d.get('space') || '-') + '\n' +
+                'About me: ' + (d.get('message') || '-');
+            franchiseForm.style.display = 'none';
+            if (franchiseSuccess) franchiseSuccess.style.display = 'block';
+            if (window.dataLayer) window.dataLayer.push({ event: 'lead_submitted', source: 'franchise' });
+            openWhatsAppLead(text);
+        });
     }
 
     // ================================================================

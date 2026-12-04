@@ -275,7 +275,13 @@
                 <p>Fill in your details. Our franchise team will contact you within 24 hours.</p>
             </div>
             <div style="max-width: 680px; margin: 0 auto; background: white; border-radius: var(--radius-xl); padding: 3rem; box-shadow: var(--shadow-lg);">
-                <form id="franchise-inquiry-form" action="https://formspree.io/f/franchise" method="POST">
+                <div id="franchise-form-success" style="display: none; text-align: center; padding: 2rem 0;">
+                    <div style="font-size: 3rem; margin-bottom: 0.75rem;">🎉</div>
+                    <h3 style="margin-bottom: 0.5rem;">Almost done — press Send in WhatsApp</h3>
+                    <p style="color: var(--text-muted);">We've opened WhatsApp with your application filled in. Just tap <strong>Send</strong> and our franchise team will call you within 24 hours.</p>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.75rem;">WhatsApp didn't open? Message us at <a href="https://wa.me/918584830090?text=Hi%2C%20I%20am%20interested%20in%20Arnav%20Telecom%20Franchise." style="color: var(--primary); font-weight: 600;">+91 85848 30090</a></p>
+                </div>
+                <form id="franchise-inquiry-form" action="https://wa.me/918584830090" method="GET">
                     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
                         <div>
                             <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-main);" for="f-name">Full Name *</label>
@@ -308,7 +314,7 @@
                         <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--text-main);" for="f-message">Tell Us About Yourself</label>
                         <textarea id="f-message" name="message" rows="4" style="width: 100%; padding: 0.875rem 1rem; border: 2px solid #E2E8F0; border-radius: var(--radius-md); font-family: inherit; font-size: 1rem; resize: vertical;" placeholder="Any retail experience, current occupation, reason for interest..."></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">Submit Franchise Application <i class="ri-send-plane-line"></i></button>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">Send Application on WhatsApp <i class="ri-whatsapp-line"></i></button>
                     <p style="text-align: center; color: var(--text-muted); font-size: 0.875rem; margin-top: 1rem;">Or WhatsApp us directly: <a href="https://wa.me/918584830090?text=Hi%2C%20I%20am%20interested%20in%20Arnav%20Telecom%20Franchise." style="color: var(--primary); font-weight: 600;">+91 85848 30090</a></p>
                 </form>
             </div>
@@ -365,7 +371,7 @@
             </div>
         </div>
     </footer>
-    <script src="script.js"></script>
+    <script src="script.js?v=20261204"></script>
     <!-- Sticky Mobile Bottom CTA Bar -->
     <div class="mobile-bottom-bar">
         <a href="tel:+918584830090" class="mobile-bottom-btn mobile-bottom-call">

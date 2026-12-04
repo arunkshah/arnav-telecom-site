@@ -893,12 +893,12 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261204"></script>
 
     <!-- ====================================================
          LEAD CAPTURE POPUP — Option 4 (Smart Timing CRM)
          Appears after 30 seconds or on exit intent.
-         Leads sent to Formspree → Your email + Google Sheet.
+         Leads sent to WhatsApp (+91 85848 30090) with details prefilled.
     ===================================================== -->
     <div id="lead-popup" role="dialog" aria-modal="true" aria-label="Get Best Price" style="
         display: none;
@@ -931,14 +931,13 @@
                 </p>
             </div>
 
-            <!-- Form → Formspree -->
+            <!-- Form → WhatsApp (prefilled message, see script.js) -->
             <form id="lead-popup-form"
-                  action="https://formspree.io/f/xbjnpkwv"
-                  method="POST"
+                  action="https://wa.me/918584830090"
+                  method="GET"
                   style="display: flex; flex-direction: column; gap: 1rem;">
 
                 <!-- Hidden source tracking -->
-                <input type="hidden" name="_subject" value="New Lead – Arnav Telecom Website">
                 <input type="hidden" name="source_page" id="lead-source-page" value="">
                 <input type="hidden" name="source_utm" id="lead-source-utm" value="">
 
@@ -975,7 +974,7 @@
                     color: white; border: none; border-radius: 10px;
                     font-size: 1rem; font-weight: 700; cursor: pointer;
                     font-family: inherit; transition: opacity 0.2s;">
-                    <i class="ri-send-plane-fill"></i> Get Best Price Now
+                    <i class="ri-whatsapp-line"></i> Get Best Price on WhatsApp
                 </button>
 
                 <p style="text-align: center; font-size: 0.8rem; color: #94A3B8; margin: 0;">
@@ -986,8 +985,8 @@
             <!-- Success State (shown after submit) -->
             <div id="lead-popup-success" style="display: none; text-align: center; padding: 1rem 0;">
                 <div style="font-size: 3rem; margin-bottom: 1rem;">✅</div>
-                <h3 style="margin-bottom: 0.5rem;">We Got Your Request!</h3>
-                <p style="color: #64748B;">Our team will call you within <strong>30 minutes</strong> during store hours.</p>
+                <h3 style="margin-bottom: 0.5rem;">Almost done — press Send in WhatsApp</h3>
+                <p style="color: #64748B;">We've opened WhatsApp with your details filled in. Tap <strong>Send</strong> and our team will reply within <strong>30 minutes</strong> during store hours.</p>
                 <a href="https://wa.me/918584830090" target="_blank" style="
                     display: inline-block; margin-top: 1.5rem;
                     padding: 0.75rem 1.5rem;
