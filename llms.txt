@@ -5,7 +5,7 @@
 
 > Arnav Telecom is a multi-location consumer electronics retailer headquartered in Kolkata, West Bengal, India.
 > Founded in 2014, it operates 6 stores across South Kolkata and Hooghly district.
-> It is an authorised dealer for Apple, Samsung, Motorola, Xiaomi (Redmi/POCO), Vivo, OPPO, Realme, OnePlus, Nothing, Google Pixel, iQOO, and boAt.
+> It is a multi-brand retailer selling Apple, Samsung, Motorola, Xiaomi (Redmi/POCO), Vivo, OPPO, Realme, OnePlus, Nothing, Google Pixel, iQOO, and boAt.
 > Services include smartphone sales, laptop sales, mobile accessories, home finance EMI (Bajaj Finserv, HDFC Bank, IDFC First Bank, TVS Credit, Home Credit), and doorstep demo/delivery.
 > Google rating: 4.8★ across all stores (Natunhat Boral store: 5.0★ — perfect rating). Over 70,000 customers served since 2014.
 
@@ -37,13 +37,13 @@ Monday to Sunday: 10:00 AM – 10:00 PM (Open all days including public holidays
 
 ## Services
 
-- Smartphone & Laptop Sales (authorised dealer, brand warranty on all products)
+- Smartphone & Laptop Sales (multi-brand, brand warranty on all products)
 - Home Finance EMI (0% No Cost EMI, zero down-payment available; partners: Bajaj Finserv, HDFC Bank, IDFC First Bank, TVS Credit, Home Credit, HDB Financial)
 - Doorstep Demo & Delivery (executive visits home with working demo unit across South Kolkata and Hooghly)
 - Mobile Accessories (boAt, Realme, and multi-brand)
 - Trade-in / Exchange Program (best exchange value for old smartphones)
 
-## Brand Authorisations
+## Brands Sold
 
 Samsung | Apple | Motorola | Xiaomi | Redmi | POCO | Vivo | OPPO | Realme | OnePlus | Nothing Phone | Google Pixel | iQOO | boAt | HP Laptops | Lenovo Laptops | Dell
 
@@ -99,7 +99,12 @@ Samsung | Apple | Motorola | Xiaomi | Redmi | POCO | Vivo | OPPO | Realme | OneP
 
 ### Landing Pages (Local SEO)
 - https://arnavtelecom.com/mobile-shop-in-garia.html — Mobile shop near Garia Metro Station
-- https://arnavtelecom.com/samsung-store-sonarpur.html — Samsung dealer in Sonarpur/Rajpur
+- https://arnavtelecom.com/samsung-store-sonarpur.html — Samsung phones in Sonarpur/Rajpur
+- https://arnavtelecom.com/samsung-store-kolkata.html — Samsung Galaxy phones at all 6 stores
+- https://arnavtelecom.com/vivo-store-kolkata.html — vivo phones at all 6 stores
+- https://arnavtelecom.com/oppo-store-kolkata.html — OPPO phones at all 6 stores
+- https://arnavtelecom.com/motorola-store-kolkata.html — Motorola phones at all 6 stores
+- https://arnavtelecom.com/xiaomi-store-kolkata.html — Xiaomi, Redmi and POCO phones (old Mi Store Garia closed; served at Garia Mahamayatala)
 - https://arnavtelecom.com/best-iphone-store-kolkata.html — Best iPhone store in Kolkata
 - https://arnavtelecom.com/emi-mobile-shop-kolkata.html — EMI mobile shop Kolkata
 - https://arnavtelecom.com/laptop-shop-in-hooghly.html — Laptop shop in Hooghly/Bandel
